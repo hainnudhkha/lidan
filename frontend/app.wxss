@@ -1,0 +1,44 @@
+/** app.wxss **/
+page {
+  --primary-color: #d93025; /* 中国红 */
+  --secondary-color: #fceceb; /* 浅红背景 */
+  --text-main: #333333;
+  --text-gray: #999999;
+  --border-color: #eeeeee;
+  
+  background-color: #f8f8f8;
+  font-size: 28rpx;
+  color: var(--text-main);
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 30rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12rpx;
+  padding: 30rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+  margin-bottom: 20rpx;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border-radius: 8rpx;
+  text-align: center;
+  padding: 20rpx 0;
+  font-size: 32rpx;
+  width: 100%;
+}
+
+.btn-hover {
+  opacity: 0.9;
+}

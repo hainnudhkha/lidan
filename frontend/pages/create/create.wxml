@@ -1,0 +1,41 @@
+<!--pages/create/create.wxml-->
+<view class="container">
+  <view class="card input-card">
+    <view class="form-title">新建礼单</view>
+
+    <!-- 标题 -->
+    <view class="form-item">
+      <text class="label">礼单名称</text>
+      <input class="input" placeholder="如：2026年张三婚礼" bindinput="onTitleInput" value="{{title}}" />
+    </view>
+
+    <!-- 办事日期 -->
+    <view class="form-item">
+      <text class="label">办事日期</text>
+      <picker mode="date" value="{{date}}" start="2000-01-01" end="2099-12-31" bindchange="onDateChange">
+        <view class="picker-view">
+          {{date}}
+        </view>
+      </picker>
+    </view>
+
+    <!-- 类型 -->
+    <view class="form-item">
+      <text class="label">事由类型</text>
+      <picker mode="selector" range="{{types}}" bindchange="onTypeChange" value="{{typeIndex}}">
+        <view class="picker-view">
+          {{types[typeIndex]}}
+        </view>
+      </picker>
+    </view>
+
+    <view class="form-item">
+      <text class="label">备注</text>
+      <input class="input" placeholder="选填" bindinput="onRemarkInput" value="{{remark}}" />
+    </view>
+  </view>
+
+  <view class="btn-group">
+    <button class="btn-primary" bindtap="onSubmit">立即创建</button>
+  </view>
+</view>

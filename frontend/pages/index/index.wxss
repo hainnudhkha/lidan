@@ -1,0 +1,123 @@
+/* pages/index/index.wxss */
+.header {
+  width: 100%;
+  margin-bottom: 30rpx;
+}
+
+.welcome {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.sub-title {
+  font-size: 26rpx;
+  color: var(--text-gray);
+  margin-top: 10rpx;
+}
+
+.overview {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: linear-gradient(135deg, #d93025, #ff6b6b);
+  color: #fff;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-item .label {
+  font-size: 24rpx;
+  opacity: 0.9;
+}
+
+.stat-item .value {
+  font-size: 40rpx;
+  font-weight: bold;
+  margin-top: 10rpx;
+}
+
+.stat-line {
+  width: 1px;
+  height: 60rpx;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.list-title {
+  width: 100%;
+  font-size: 32rpx;
+  font-weight: bold;
+  margin: 30rpx 0 20rpx;
+  color: var(--text-main);
+}
+
+.ledger-list {
+  width: 100%;
+}
+
+.ledger-item {
+  display: flex;
+  align-items: center;
+  padding: 30rpx;
+}
+
+.ledger-icon {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 28rpx;
+  margin-right: 20rpx;
+  font-weight: bold;
+}
+
+/* 类型颜色 */
+.type-wedding { background-color: #d93025; } /* 婚礼-红 */
+.type-funeral { background-color: #333333; } /* 白事-黑 */
+.type-baby { background-color: #ff9f43; }    /* 满月-橙 */
+.type-other { background-color: #54a0ff; }   /* 其他-蓝 */
+
+.ledger-info {
+  flex: 1;
+}
+
+.ledger-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  margin-bottom: 8rpx;
+}
+
+.ledger-date {
+  font-size: 24rpx;
+  color: var(--text-gray);
+}
+
+.ledger-amount {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.fab-btn {
+  position: fixed;
+  bottom: 60rpx;
+  right: 40rpx;
+  width: 100rpx;
+  height: 100rpx;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 60rpx;
+  box-shadow: 0 4rpx 16rpx rgba(217, 48, 37, 0.4);
+  z-index: 100;
+}

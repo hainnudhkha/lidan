@@ -1,0 +1,37 @@
+<!--pages/record/record.wxml-->
+<view class="container">
+  <view class="card input-card">
+    <view class="form-item">
+      <text class="label">姓名</text>
+      <input class="input" placeholder="输入宾客姓名" focus="{{true}}" bindinput="onNameInput" value="{{guestName}}" />
+    </view>
+    
+    <view class="form-item">
+      <text class="label">金额</text>
+      <input class="input amount-input" type="digit" placeholder="0.00" bindinput="onAmountInput" value="{{amount}}" />
+    </view>
+    
+    <!-- 自动大写显示 -->
+    <view class="capital-display" wx:if="{{capitalAmount}}">
+      {{capitalAmount}}
+    </view>
+
+    <view class="form-item">
+      <text class="label">备注</text>
+      <input class="input" placeholder="选填 (如: 微信/代礼)" bindinput="onRemarkInput" value="{{remark}}" />
+    </view>
+    
+    <!-- 快捷标签 -->
+    <view class="tags">
+      <view class="tag" bindtap="onSelectTag" data-tag="微信">微信</view>
+      <view class="tag" bindtap="onSelectTag" data-tag="现金">现金</view>
+      <view class="tag" bindtap="onSelectTag" data-tag="代礼">代礼</view>
+    </view>
+  </view>
+
+  <view class="btn-group">
+    <button class="btn-primary" bindtap="onSave">{{recordId ? '保存修改' : '保存并记下一笔'}}</button>
+    <button class="btn-secondary" wx:if="{{recordId}}" bindtap="onDelete" style="color: #ff4d4f;">删除记录</button>
+    <button class="btn-secondary" bindtap="onCancel" wx:else>取消</button>
+  </view>
+</view>

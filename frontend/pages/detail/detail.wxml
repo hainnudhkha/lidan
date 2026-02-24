@@ -1,0 +1,47 @@
+<!--pages/detail/detail.wxml-->
+<view class="container">
+  <!-- 礼单头部信息 -->
+  <view class="card header-card">
+    <view class="title">{{ledger.title}}</view>
+    <view class="date">日期：{{ledger.eventDate}}</view>
+    <view class="stats-row">
+      <view class="stat">
+        <text class="num">¥ {{ledger.totalAmount}}</text>
+        <text class="txt">总金额</text>
+      </view>
+      <view class="line"></view>
+      <view class="stat">
+        <text class="num">{{ledger.totalCount}}</text>
+        <text class="txt">总人数</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <input class="search-input" placeholder="输入姓名搜索..." bindinput="onSearch" />
+  </view>
+
+  <!-- 礼金记录列表 -->
+  <view class="record-list">
+    <view class="list-header">
+      <text class="col-name">姓名</text>
+      <text class="col-money">金额</text>
+      <text class="col-remark">备注</text>
+    </view>
+    <block wx:for="{{records}}" wx:key="id">
+      <view class="record-item" bindtap="onEditRecord" data-id="{{item.id}}" data-index="{{index}}">
+        <view class="col-name">{{item.guestName}}</view>
+        <view class="col-money">¥ {{item.amount}}</view>
+        <view class="col-remark">{{item.remark || '-'}}</view>
+      </view>
+    </block>
+  </view>
+
+  <!-- 底部操作栏 -->
+  <view class="bottom-bar">
+    <button class="btn-action btn-delete" bindtap="onDeleteLedger" style="background-color: #ff4d4f; color: white;">删除</button>
+    <button class="btn-action btn-export" bindtap="onExport">导出Excel</button>
+    <button class="btn-action btn-add" bindtap="onAddRecord">记一笔</button>
+  </view>
+</view>

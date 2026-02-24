@@ -1,0 +1,40 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="header">
+    <view class="welcome">乡礼云 · 电子礼单管家</view>
+    <view class="sub-title">记录每一份人情往来</view>
+  </view>
+
+  <!-- 统计概览 -->
+  <view class="card overview">
+    <view class="stat-item">
+      <text class="label">累计收礼</text>
+      <text class="value">¥ {{totalAmount}}</text>
+    </view>
+    <view class="stat-line"></view>
+    <view class="stat-item">
+      <text class="label">礼单数量</text>
+      <text class="value">{{ledgerCount}}</text>
+    </view>
+  </view>
+
+  <!-- 礼单列表 -->
+  <view class="list-title">我的礼单</view>
+  <view class="ledger-list">
+    <block wx:for="{{ledgerList}}" wx:key="id">
+      <view class="card ledger-item" bindtap="goToDetail" data-id="{{item.id}}">
+        <view class="ledger-icon {{item.typeClass}}">{{item.typeText}}</view>
+        <view class="ledger-info">
+          <view class="ledger-title">{{item.title}}</view>
+          <view class="ledger-date">{{item.eventDate}}</view>
+        </view>
+        <view class="ledger-amount">¥ {{item.amount}}</view>
+      </view>
+    </block>
+  </view>
+
+  <!-- 新建按钮 (悬浮) -->
+  <view class="fab-btn" bindtap="goToCreate">
+    <text>+</text>
+  </view>
+</view>

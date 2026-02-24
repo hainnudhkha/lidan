@@ -1,0 +1,34 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/create/create",
+    "pages/detail/detail",
+    "pages/record/record"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#d93025",
+    "navigationBarTitleText": "乡礼云",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#d93025",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "礼单",
+        "iconPath": "images/ledger.png",
+        "selectedIconPath": "images/ledger_active.png"
+      },
+      {
+        "pagePath": "pages/create/create",
+        "text": "新建",
+        "iconPath": "images/add.png",
+        "selectedIconPath": "images/add_active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}
