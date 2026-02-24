@@ -30,8 +30,10 @@ mvn clean package -DskipTests
 ### 3.3 上传并运行
 将 jar 包上传到服务器，使用以下命令启动（后台运行）：
 ```bash
-# 替换你的真实 AppID 和 Secret
+# 替换你的真实数据库密码和 AppID/Secret
 nohup java -jar -Dspring.profiles.active=prod \
+  -DDB_USERNAME=root \
+  -DDB_PASSWORD=你的数据库密码 \
   -DWX_APPID=你的AppID \
   -DWX_SECRET=你的Secret \
   lidan-server-0.0.1-SNAPSHOT.jar > server.log 2>&1 &
